@@ -1,0 +1,28 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>ملفات مجانية - Mariam studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#f6dcd8;--rose:#a8584a;--rl:#d4a5a0;--ink:#4a3a33}
+*{box-sizing:border-box}body{margin:0;background:var(--pink);color:var(--ink);font-family:'Noto Kufi Arabic',sans-serif;padding:18px}
+.frame{max-width:980px;margin:auto;border:2px dotted var(--rl);border-radius:26px;padding:22px;background:#fff6f4}
+h1{color:var(--rose);text-align:center;margin:8px 0 4px;font-size:28px}.sub{text-align:center;margin:0 0 18px;font-size:15px}
+.intro{display:block;max-width:420px;width:100%;margin:0 auto 22px;border-radius:18px;border:2px dotted var(--rl)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:#fff;border:2px dotted var(--rl);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.card img{width:100%;border-radius:12px;background:var(--pink)}
+.card h2{margin:4px 0 0;font-size:17px;color:var(--rose)}.card p{margin:0;font-size:13px}
+.btn{margin-top:auto;display:block;text-align:center;background:var(--rose);color:#fff;text-decoration:none;padding:11px;border-radius:14px;font-weight:700}
+.intro-card{text-align:center}.intro-card img{max-width:260px;margin:auto}
+footer{text-align:center;margin-top:22px;color:var(--rose);font-weight:700;letter-spacing:.5px}
+</style></head><body><div class="frame">
+<img class="intro" id="hero" alt="Mariam studio">
+<h1>ملفات مجانية</h1><p class="sub">حمّل ما يعجبك، اطبعه أو عبّئه على جهازك. وتابع الصفحة لتصلك الملفات الجديدة.</p>
+<div class="grid" id="g"><div class="card intro-card"><img id="i2" alt="Mariam studio"><h2>أهلاً بك في Mariam studio</h2><p>كل الملفات هنا مجانية.</p></div></div>
+<footer>Mariam studio</footer></div>
+<script src="img1.js"></script><script src="img2.js"></script><script src="img3.js"></script><script src="data.js"></script>
+<script>
+hero.src=IMG.intro;i2.src=IMG.intro;
+FILES.forEach(f=>{const c=document.createElement('div');c.className='card';
+c.innerHTML='<img alt=""><h2></h2><p></p><a class="btn" download>تحميل مجاني</a>';
+c.querySelector('img').src=IMG[f.id];c.querySelector('h2').textContent=f.name;c.querySelector('p').textContent=f.desc;c.querySelector('a').href=f.dl;g.appendChild(c)});
+</script></body></html>
